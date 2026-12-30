@@ -105,3 +105,10 @@ src/replicant-space/
 - **Build:** `./scripts/build.sh` makes `dist/ReplicantSpace.zip`. Pushing a `v*` tag builds it on GitHub and attaches
   it to the release. Or, without a tag: Actions › build › *Run workflow* with a version (e.g. `v1.1.0`) makes the tag
   and the release from `main`.
+
+## License
+
+Released under the [PolyForm Noncommercial License 1.0.0](LICENSE). You may use, change and share this add-on for any
+noncommercial purpose: personal use, hobby projects, research, study, schools, charities and public bodies. Keep the
+`Required Notice` line from [LICENSE](LICENSE) with any copy you pass on. Commercial use needs the owner's permission.
+The bundled `octos.min.js` stays under its own MIT license (`LICENSE-octos.txt`).
